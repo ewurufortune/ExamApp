@@ -110,9 +110,10 @@ const FlashCard: React.FC<FlashCardProps> = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent: 'center',
+    justifyContent: 'flex-start',
     alignItems: 'center',
     padding: 20,
+    paddingTop: 60,
   },
   card: {
     backgroundColor: 'white',
@@ -120,6 +121,7 @@ const styles = StyleSheet.create({
     padding: 20,
     width: width - 40,
     minHeight: 400,
+    maxHeight: '80%',
     shadowColor: '#000',
     shadowOffset: {
       width: 0,
@@ -130,7 +132,7 @@ const styles = StyleSheet.create({
     elevation: 5,
   },
   cardContent: {
-    flex: 1,
+    flexGrow: 1,
   },
   discipline: {
     fontSize: 14,

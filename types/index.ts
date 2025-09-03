@@ -13,17 +13,16 @@ export interface Question {
 }
 
 export type Discipline = 
-  | 'Clinical Chemistry'
-  | 'Hematology' 
-  | 'Microbiology'
-  | 'Immunology'
-  | 'Parasitology'
-  | 'Histopathology'
-  | 'Medical Mycology'
-  | 'Virology'
-  | 'Blood Transfusion Science'
-  | 'Cytology'
-  | 'Histochemistry';
+  | 'Clinical Chemistry - Electrolytes & Acid-Base'
+  | 'Clinical Chemistry - Glucose Metabolism'
+  | 'Clinical Chemistry - Proteins & Enzymes'
+  | 'Clinical Chemistry - Lipids & Lipoproteins'
+  | 'Clinical Chemistry - Liver Function'
+  | 'Clinical Chemistry - Renal Function'
+  | 'Clinical Chemistry - Endocrinology'
+  | 'Clinical Chemistry - Toxicology'
+  | 'Clinical Chemistry - Tumor Markers'
+  | 'Clinical Chemistry - General';
 
 export interface UserProgress {
   discipline: Discipline;
